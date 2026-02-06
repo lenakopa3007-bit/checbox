@@ -1,0 +1,49 @@
+/* CSS Variables */
+:root {
+    /* Кольори фону */
+    --bg-body: #4a5568;
+    --bg-container: #4a5568;
+    --bg-header: #4a5568;
+    --bg-footer: #4a5568;
+    --bg-item-light: #a7afbc;
+    --bg-item-dark: #8891a5;
+    --bg-item-hover: #7a8495;
+    --bg-item-active: #c53030;
+    --bg-checkbox: #ffffff;
+    
+    /* Кольори тексту */
+    --color-primary: #fc8181;
+    --color-text: #ffffff;
+    --color-text-checked: #c5cbd5;
+    --color-white: #ffffff;
+    --color-black: #000000;
+    
+    /* Кольори бейджів */
+    --color-badge-orange: #ed8936;
+    --color-badge-pink: #ed64a6;
+    --color-badge-white: #ffffff;
+    
+    /* Розміри */
+    --border-width: 15px;
+    --border-color: #e2e8f0;
+    --border-radius: 0px;
+    --checkbox-size: 20px;
+    --badge-size: 28px;
+    
+    /* Шрифти */
+    --font-family: "Trebuchet MS", Trebuchet, Arial, sans-serif;
+    --font-size-base: 1em;
+    --font-size-large: 1.25em;
+    --font-size-xlarge: 1.25em;
+    --font-size-title: 2.5em;
+    
+    /* Відступи */
+    --spacing-small: 0px;
+    --spacing-medium: 20px;
+    --spacing-large: 30px;
+    --item-padding: 18px;
+    
+    /* Анімації */
+    --transition-speed: 0.1s;
+    --transition-ease: ease-in;
+}

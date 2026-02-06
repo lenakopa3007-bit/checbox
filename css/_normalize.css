@@ -1,0 +1,335 @@
+/*! normalize.css v8.0.1 | MIT License | github.com/necolas/normalize.css */
+
+/* Document
+   ========================================================================== */
+
+/**
+ * 1. Виправлена висота рядка.
+ * 2. Заборона коригування розміру шрифту.
+ */
+
+html {
+  line-height: 1.15; /* 1 */
+  -webkit-text-size-adjust: 100%; /* 2 */
+}
+
+/* Sections
+   ========================================================================== */
+
+/**
+ * Відступи.
+ */
+
+body {
+  margin: 0;
+}
+
+main {
+  display: block;
+}
+
+h1 {
+  font-size: 2em;
+  margin: 0.67em 0;
+}
+
+/* Групування контенту
+   ========================================================================== */
+
+/**
+ * 1. Додано розмір блоку.
+  */
+
+hr {
+  box-sizing: content-box; /* 1 */
+  height: 0; /* 1 */
+  overflow: visible; /* 2 */
+}
+
+/**
+ * 1. Маштабування шрифту і розмір.
+ */
+
+pre {
+  font-family: monospace, monospace; /* 1 */
+  font-size: 1em; /* 2 */
+}
+
+/* Семантика тексту
+   ========================================================================== */
+
+/**
+ * Видалено сірий фон з активних посилань.
+ */
+
+a {
+  background-color: transparent;
+}
+
+/**
+ * Оформлення тексту.
+ */
+
+abbr[title] {
+  border-bottom: none; /* 1 */
+  text-decoration: underline; /* 2 */
+  text-decoration: underline dotted; /* 2 */
+}
+
+/**
+ * Товщина шрифта.
+ */
+
+b,
+strong {
+  font-weight: bolder;
+}
+
+/**
+ Розмір шрифту непарних елементів.
+ */
+
+code,
+kbd,
+samp {
+  font-family: monospace, monospace; /* 1 */
+  font-size: 1em; /* 2 */
+}
+
+/**
+ * Розмір шрифту.
+ */
+
+small {
+  font-size: 80%;
+}
+
+/**
+ * Запобігання впливу елементів на рядок.
+ */
+
+sub,
+sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+
+sub {
+  bottom: -0.25em;
+}
+
+sup {
+  top: -0.5em;
+}
+
+/* Вбудований контент
+   ========================================================================== */
+
+/**
+ * Рамка зображень в середині посилань.
+ */
+
+img {
+  border-style: none;
+}
+
+/* Forms
+   ========================================================================== */
+
+/**
+ * 1. Стилі шрифтів. Видалені відступи.
+  */
+
+button,
+input,
+optgroup,
+select,
+textarea {
+  font-family: inherit; /* 1 */
+  font-size: 100%; /* 1 */
+  line-height: 1.15; /* 1 */
+  margin: 0; /* 2 */
+}
+
+/**
+ * Показати переповнення
+ */
+
+button,
+input { /* 1 */
+  overflow: visible;
+}
+
+/**
+ * Текстове перетворення
+ */
+
+button,
+select { /* 1 */
+  text-transform: none;
+}
+
+/**
+ * Стилізація клікабельного тексту.
+ */
+
+button,
+[type="button"],
+[type="reset"],
+[type="submit"] {
+  -webkit-appearance: button;
+}
+
+/**
+ * Внутрішня рамка та відступи.
+ */
+
+button::-moz-focus-inner,
+[type="button"]::-moz-focus-inner,
+[type="reset"]::-moz-focus-inner,
+[type="submit"]::-moz-focus-inner {
+  border-style: none;
+  padding: 0;
+}
+
+/**
+ * Стилі фокусів.
+ */
+
+button:-moz-focusring,
+[type="button"]:-moz-focusring,
+[type="reset"]:-moz-focusring,
+[type="submit"]:-moz-focusring {
+  outline: 1px dotted ButtonText;
+}
+
+/**
+ * Відступи.
+ */
+
+fieldset {
+  padding: 0.35em 0.75em 0.625em;
+}
+
+/**
+ * 1. Обтікання текстом.
+ * 2. Успадкування кольорів від елементів `fieldset`.
+ * 3. Видалено відступи.
+ *     */
+
+legend {
+  box-sizing: border-box; /* 1 */
+  color: inherit; /* 2 */
+  display: table; /* 1 */
+  max-width: 100%; /* 1 */
+  padding: 0; /* 3 */
+  white-space: normal; /* 1 */
+}
+
+/**
+ * Вертикальне вирівнювання.
+ */
+
+progress {
+  vertical-align: baseline;
+}
+
+/**
+ * Видалено вертикальну смугу прокручування.
+ */
+
+textarea {
+  overflow: auto;
+}
+
+/**
+ * 1. Розмір блоку.
+ * 2. Відступ.
+ */
+
+[type="checkbox"],
+[type="radio"] {
+  box-sizing: border-box; /* 1 */
+  padding: 0; /* 2 */
+}
+
+/**
+ * Стиль курсорів кнопок збільшення та зменшення.
+ */
+
+[type="number"]::-webkit-inner-spin-button,
+[type="number"]::-webkit-outer-spin-button {
+  height: auto;
+}
+
+/**
+ * 1. Виправлений стиль.
+  */
+
+[type="search"] {
+  -webkit-appearance: textfield; /* 1 */
+  outline-offset: -2px; /* 2 */
+}
+
+/**
+ * Видалені внутрішні відступи.
+ */
+
+[type="search"]::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+
+/**
+ * 1. Виправлена неможливість стилізації неправильних типів.
+ * 2. Властивості шрифту.
+ */
+
+::-webkit-file-upload-button {
+  -webkit-appearance: button; /* 1 */
+  font: inherit; /* 2 */
+}
+
+/* Interactive
+   ========================================================================== */
+
+/*
+ * Правильне відображення у всіх браузерах.
+ */
+
+details {
+  display: block;
+}
+
+summary {
+  display: list-item;
+}
+
+/* Misc
+   ========================================================================== */
+
+/**
+ * Додано правильний дисплей in IE 10+.
+ */
+
+template {
+  display: none;
+}
+
+[hidden] {
+  display: none;
+}
+
+/* Додаткові поширені скидання */
+
+* {
+  box-sizing: border-box;
+}
+
+ul,
+ol {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
